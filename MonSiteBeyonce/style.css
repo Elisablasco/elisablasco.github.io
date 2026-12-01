@@ -1,0 +1,34 @@
+h1.nom
+{
+text-align: center;
+}
+
+h1.présentation
+{
+color : pink;
+text-decoration: underline;
+text-align: center;
+}
+
+h1.informations
+{
+color : green;
+text-align: center;
+}
+
+h1.photo
+{
+text-align: center;
+}
+
+h1.albums
+{
+color : blue;
+text-align: center;
+}
+
+h1.partenaires 
+{
+text-align: center;
+color : purple;
+}

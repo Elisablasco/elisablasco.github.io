@@ -1,0 +1,417 @@
+
+/* PARAMETRES GENERAUX */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f6f1;
+    color: #242424;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* COULEURS ET TITRES */
+
+.sur-titre {
+    color: #b89a62;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.section h2,
+.photo-section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.trait {
+    width: 55px;
+    height: 3px;
+    background-color: #b89a62;
+    margin: 20px 0;
+}
+
+.texte-intro {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #777;
+}
+
+
+/* BOUTONS */
+
+.bouton {
+    display: inline-block;
+    padding: 12px 28px;
+    border: 1px solid #b89a62;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: #b89a62;
+    color: #171717;
+}
+
+.bouton-noir {
+    background-color: #171717;
+    border-color: #171717;
+}
+
+.bouton-noir:hover {
+    background-color: #b89a62;
+    border-color: #b89a62;
+    color: white;
+}
+
+
+/* EN-TETE */
+
+.hero {
+    min-height: 600px;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("image/beyonce.jpg") center 35% / cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    padding: 25px 8%;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+.navigation a {
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #c5a66c;
+}
+
+.hero-content {
+    margin: auto;
+    padding: 70px 0;
+}
+
+.hero-content h1 {
+    font-size: 85px;
+    letter-spacing: 12px;
+    margin: 10px 0;
+}
+
+.hero-description {
+    font-size: 17px;
+    color: #eee;
+}
+
+.hero-date {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #d5c39d;
+}
+
+
+/* PRESENTATION */
+
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    text-align: left;
+    background-color: white;
+}
+
+.presentation-image {
+    flex: 1;
+}
+
+.presentation-image img {
+    width: 100%;
+    max-height: 470px;
+    object-fit: cover;
+}
+
+.presentation-texte {
+    flex: 1;
+}
+
+.presentation-texte p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+
+/* VIDEO */
+
+.video-section {
+    background-color: #171717;
+    color: white;
+}
+
+.video-section .texte-intro {
+    color: #ccc;
+}
+
+.video-container {
+    max-width: 750px;
+    margin: 35px auto 0;
+}
+
+.video-container video {
+    width: 100%;
+    max-height: 430px;
+    background-color: black;
+}
+
+
+/* PHOTO OFFICIELLE */
+
+.photo-section {
+    background-color: #e9e3d8;
+    padding: 75px 15%;
+    text-align: center;
+}
+
+
+/* ALBUMS */
+
+.albums-section {
+    background-color: white;
+}
+
+.albums-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.album-card {
+    background-color: #f8f6f1;
+    color: #222;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.3s;
+    border: 1px solid #e9e3d8;
+}
+
+.album-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.album-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.album-card:hover img {
+    transform: scale(1.04);
+}
+
+.album-info {
+    padding: 18px 10px;
+}
+
+.album-info h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.album-info p {
+    color: #a58a58;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* PARTENAIRES */
+
+.partenaires-section {
+    background-color: #f1ede5;
+}
+
+.liens-partenaires {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.liens-partenaires a {
+    background-color: #171717;
+    color: white;
+    padding: 13px 25px;
+    border: 1px solid #171717;
+    transition: 0.3s;
+}
+
+.liens-partenaires a:hover {
+    background-color: #b89a62;
+    border-color: #b89a62;
+}
+
+
+/* RESEAUX SOCIAUX */
+
+.reseaux-section {
+    background-color: #171717;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.reseaux-section h2 {
+    margin-bottom: 20px;
+}
+
+.reseaux-section img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.reseaux-section img:hover {
+    transform: scale(1.2);
+}
+
+
+/* LOCALISATION */
+
+.localisation {
+    background-color: white;
+}
+
+.localisation iframe {
+    max-width: 850px;
+    margin-top: 25px;
+}
+
+
+/* PIED DE PAGE */
+
+footer {
+    background-color: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+footer p:first-child {
+    color: #b89a62;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* VERSION TELEPHONE ET TABLETTE */
+
+@media screen and (max-width: 850px) {
+
+    .presentation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presentation-image img {
+        max-height: 400px;
+    }
+
+    .trait {
+        margin: 20px auto;
+    }
+
+    .albums-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .navigation {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .section {
+        padding: 55px 7%;
+    }
+
+    .albums-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+        letter-spacing: 5px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .section h2,
+    .photo-section h2 {
+        font-size: 27px;
+    }
+
+    .liens-partenaires {
+        flex-direction: column;
+    }
+
+    .photo-section {
+        padding: 55px 8%;
+    }
+}
