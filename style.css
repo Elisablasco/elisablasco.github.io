@@ -1,0 +1,191 @@
+/* Site d'Elisa Blasco — beige, blanc, touches dorées et noir */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f8f6f1;color:#242424;line-height:1.7}
+h1,h2,h3,h4{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+a{text-decoration:none;color:inherit}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:2px solid #b89a62;outline-offset:3px}
+
+/* Navigation */
+#header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;padding:22px 8%;background:#171717;color:#fff}
+#header .logo{font-family:Georgia,serif;font-size:18px;letter-spacing:3px;color:#fff}
+#nav ul{list-style:none;display:flex;gap:45px;flex-wrap:wrap}
+#nav a{color:#fff;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding-bottom:4px;border-bottom:1px solid transparent;transition:.3s}
+#nav a:hover,#nav a[aria-current]{color:#c5a66c;border-bottom-color:#c5a66c}
+
+/* Accueil : bandeau */
+#banner{min-height:600px;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.65)),linear-gradient(135deg,#3a3125,#171717);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 8% 110px;position:relative}
+#banner h2{font-size:85px;letter-spacing:12px;margin-bottom:25px;color:#fff}
+#banner p{font-size:17px;color:#eee;max-width:560px}
+#banner .more{position:absolute;bottom:35px;display:inline-block;padding:12px 28px;border:1px solid #b89a62;color:#fff;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+#banner .more:hover{background:#b89a62;color:#171717}
+
+/* Sections */
+.wrapper{padding:85px 10%}
+.inner{max-width:760px;margin:0 auto}
+.special{text-align:center}
+.style1{background:#fff}
+.style1 h2{font-size:35px;margin-bottom:25px}
+.style1 h2::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin:20px auto 0}
+.style1 p{color:#666}
+
+/* Accueil : études / projet */
+#two{background:#fff}
+.spotlight{display:flex;align-items:center;gap:65px;padding:85px 10%;background:#f8f6f1}
+.spotlight:nth-child(even){background:#e9e3d8;flex-direction:row-reverse}
+.spotlight .image{flex:1}
+.spotlight .image img{width:100%;max-height:470px;object-fit:cover}
+.spotlight .content{flex:1}
+.spotlight .content h2{font-size:35px;margin-bottom:20px}
+.spotlight .content h2::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin-top:20px}
+.spotlight .content p{color:#666}
+
+/* Compétences */
+#main>header{background:#e9e3d8;text-align:center;padding:75px 15%}
+#main>header h2{font-size:35px}
+#main>header h2::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin:20px auto 0}
+.style5{background:#fff}
+.style5 h3,.style5 h4{font-size:26px;margin-bottom:15px;color:#171717}
+.style5 p{color:#666}
+.style5 a{color:#a58a58;border-bottom:1px solid #b89a62}
+.style5 a:hover{color:#171717}
+hr{border:0;border-top:1px solid #e9e3d8;margin:45px 0}
+
+/* Sections générales, portfolio */
+.section{padding:85px 10%;text-align:center}
+.albums-section{background:#fff}
+.sur-titre{color:#b89a62;font-size:12px;font-weight:bold;letter-spacing:4px;margin-bottom:15px}
+#albums h2{font-size:35px;margin-bottom:20px}
+.texte-intro{max-width:650px;margin:0 auto 40px;color:#777}
+.albums-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.album-card{display:block;background:#f8f6f1;color:#222;overflow:hidden;border:1px solid #e9e3d8;transition:.3s}
+.album-card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:.4s}
+.album-card:hover{transform:translateY(-8px);box-shadow:0 10px 25px rgba(0,0,0,.12)}
+.album-card:hover img{transform:scale(1.04)}
+.album-info{padding:18px 10px}
+.album-info h3{font-size:20px}
+
+/* Pages de détail */
+.page-detail{background:#fff}
+.page-detail .albums-section{max-width:900px;margin:0 auto;padding:85px 8%}
+.page-detail h1{font-size:50px;letter-spacing:6px;margin-bottom:25px;color:#171717}
+.page-detail h1::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin:20px auto 0}
+.page-detail .albums-section>p{text-align:left;color:#666;margin-bottom:40px}
+.presentation{margin-bottom:30px}
+.presentation-image{display:grid;gap:20px}
+.presentation-image img{width:100%;height:auto;max-height:520px;object-fit:cover}
+.video-section{background:#171717;padding:35px;margin-bottom:10px}
+.video-container{max-width:750px;margin:0 auto}
+.video-container video{width:100%;max-height:430px;background:#000}
+.bouton{display:inline-block;padding:12px 28px;border:1px solid #b89a62;color:#fff;font-size:12px;font-weight:bold;letter-spacing:2px;margin-top:25px;transition:.3s}
+.bouton-noir{background:#171717;border-color:#171717}
+.bouton-noir:hover{background:#b89a62;border-color:#b89a62;color:#fff}
+
+/* Pied de page */
+#footer{background:#111;color:#ccc;text-align:center;padding:30px 15px;font-size:12px;letter-spacing:1px}
+#footer ul{list-style:none}
+#footer a{color:#b89a62;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+#footer a:hover{color:#fff}
+
+@media (max-width:850px){
+  #header{justify-content:center}
+  #nav ul{gap:18px;justify-content:center}
+  .spotlight,.spotlight:nth-child(even){flex-direction:column;gap:35px;text-align:center}
+  .spotlight .content h2::after{margin-left:auto;margin-right:auto}
+  .albums-grid{grid-template-columns:repeat(2,1fr)}
+  #banner h2{font-size:55px}
+}
+@media (max-width:500px){
+  .section,.wrapper,.spotlight{padding:55px 7%}
+  .albums-grid{grid-template-columns:1fr}
+  #banner{min-height:500px}
+  #banner h2{font-size:40px;letter-spacing:5px}
+  #nav a{font-size:11px}
+  .page-detail h1{font-size:34px;letter-spacing:3px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Images des pages de détail */
+.presentation{margin:10px 0 30px}
+.presentation-image{display:flex;justify-content:center}
+.presentation-image img{width:100%;max-width:720px;height:auto;max-height:none;object-fit:contain;padding:12px;background:#fff;border:1px solid #e9e3d8;box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.presentation-image.galerie{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;align-items:center;justify-items:center}
+.presentation-image.galerie img{max-width:none;height:100%;max-height:420px;background:#f8f6f1;transition:.3s}
+.presentation-image.galerie img:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(0,0,0,.14)}
+@media (max-width:500px){
+  .presentation-image.galerie{grid-template-columns:1fr}
+  .presentation-image.galerie img{height:auto}
+}
+
+/* Carte Google Maps */
+#footer iframe{display:block;width:100%;max-width:850px;height:320px;border:0;margin:30px auto 0}
+@media (max-width:500px){#footer iframe{height:240px}}
+
+/* Pochettes du portfolio : toutes de la même taille, image entière visible */
+.album-card img{aspect-ratio:1/1;object-fit:contain;padding:14px;background:#fff;border-bottom:1px solid #e9e3d8}
+/* Pour remplir toute la pochette (image rognée), remplace "contain" par "cover" et mets padding:0 */
+
+/* Portrait sous « Qui suis-je? » */
+.portrait{position:relative;width:min(340px,80%);margin:55px auto 16px}
+.portrait::before{content:"";position:absolute;inset:0;border:1px solid #b89a62;transform:translate(16px,16px)}
+.portrait img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;box-shadow:0 14px 34px rgba(0,0,0,.15)}
+
+/* Boutons côte à côte */
+.boutons{display:flex;justify-content:center;flex-wrap:wrap;gap:0 18px}
+.bouton-dore{background:#b89a62;border-color:#b89a62;color:#fff}
+.bouton-dore:hover{background:#171717;border-color:#171717;color:#fff}
+
+/* Contact */
+#contact{scroll-margin-top:90px}
+#footer h2{font-size:32px;color:#fff;letter-spacing:3px;margin-bottom:5px}
+#footer h2::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin:18px auto 0}
+.contact-infos{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;margin-top:25px}
+#footer .contact-infos a{font-size:14px;letter-spacing:1px;text-transform:none;font-weight:normal;color:#ddd;border-bottom:1px solid #b89a62;padding-bottom:3px}
+#footer .contact-infos a:hover{color:#b89a62}
+
+/* Icônes de compétences */
+.competences{background:#f8f6f1;padding:75px 10%}
+.competences-grille{list-style:none;max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:40px 25px}
+.competences-grille li{text-align:center}
+.icone{display:flex;align-items:center;justify-content:center;width:84px;height:84px;margin:0 auto 18px;border:1px solid #b89a62;border-radius:50%;background:#fff;color:#a58a58;transition:.3s}
+.icone svg{width:34px;height:34px}
+.competences-grille li:hover .icone{background:#171717;color:#c5a66c;border-color:#171717;transform:translateY(-5px)}
+.competences-grille h3{font-size:19px;color:#171717}
+@media (max-width:850px){.competences-grille{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:500px){.competences{padding:55px 7%}.competences-grille{gap:30px 15px}}
+
+/* Sous-titre de la page compétences */
+.sous-titre{margin-top:22px;font-size:17px;letter-spacing:2px;color:#6b5f4d}
+
+/* Page « À propos de moi » : deux cartes centrées */
+.albums-grid-deux{grid-template-columns:repeat(2,1fr);max-width:640px;margin:0 auto}
+@media (max-width:500px){.albums-grid-deux{grid-template-columns:1fr}}
+
+/* Icônes sur les pages Voyages et Loisirs */
+.page-detail .competences-grille{margin:45px auto 50px}
+.competences-grille.trois{grid-template-columns:repeat(3,1fr)}
+.competences-grille.quatre{grid-template-columns:repeat(4,1fr)}
+@media (max-width:850px){.competences-grille.trois,.competences-grille.quatre{grid-template-columns:repeat(2,1fr)}}
+
+/* Loisirs : 5 icônes */
+.competences-grille.cinq{grid-template-columns:repeat(5,1fr);gap:40px 15px}
+@media (max-width:850px){.competences-grille.cinq{grid-template-columns:repeat(2,1fr)}.competences-grille.cinq li:last-child{grid-column:1/-1}}
+
+/* Vidéo de présentation (accueil) */
+.video-presentation{background:#e9e3d8;padding:85px 10%}
+.video-cadre{position:relative;max-width:960px;margin:0 auto}
+.video-cadre::before{content:"";position:absolute;inset:0;border:1px solid #b89a62;transform:translate(16px,16px)}
+.video-cadre video{position:relative;width:100%;aspect-ratio:16/9;background:#171717;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+@media (max-width:500px){.video-presentation{padding:55px 7%}.video-cadre::before{transform:translate(8px,8px)}}
+
+/* Page SAE : plusieurs projets */
+.projet-bloc{text-align:left;margin-bottom:55px}
+.projet-bloc+.projet-bloc{border-top:1px solid #e9e3d8;padding-top:55px}
+.projet-bloc h2{font-size:32px;color:#171717;margin-bottom:18px}
+.projet-bloc h2::after{content:"";display:block;width:55px;height:3px;background:#b89a62;margin-top:16px}
+.projet-bloc p{color:#666;margin-bottom:16px}
+.projet-bloc .competences-dev{color:#242424;margin-bottom:30px}
+.projet-bloc .competences-dev strong{color:#a58a58}
+.presentation-image.galerie.quatre{grid-template-columns:repeat(2,1fr)}
+@media (max-width:500px){.presentation-image.galerie.quatre{grid-template-columns:1fr}}
